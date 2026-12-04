@@ -1,6 +1,6 @@
 cask "longyan-reader" do
-  version "1.1.1"
-  sha256 "5f7eb066f10e514319aba2dc58fe57ddcbddae2d160375b991b966082914e2e0"
+  version "1.2"
+  sha256 "9c06f97aaec72c1dfbf87353a07a864b60d19d738090474356ab7f200b3b8e18"
 
   url "https://github.com/mapuchuu/longyan-reader/releases/download/v#{version}/LongyanReader-#{version}.zip"
   name "Longyan Reader"
